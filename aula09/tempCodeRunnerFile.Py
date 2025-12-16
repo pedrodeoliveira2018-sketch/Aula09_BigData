@@ -1,0 +1,2 @@
+def masa (a,b)
+    
